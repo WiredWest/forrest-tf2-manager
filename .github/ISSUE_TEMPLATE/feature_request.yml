@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an improvement to Forrest TF2 Manager
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem or workflow
+      description: What server-management task is difficult or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed behavior
+      description: Describe how you would expect Forrest to handle it.
+    validations:
+      required: true

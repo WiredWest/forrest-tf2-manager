@@ -1,0 +1,5 @@
+Forrest TF2 Manager v0.6.1 Revision 1
+
+Fixes the service compilation failure in ContentStoreManager.cs reported at lines 1602-1603.
+The nested collection expressions inside List<string[]> were replaced with explicit new[] string arrays.
+No feature behavior was removed or changed.

@@ -1,0 +1,8 @@
+Forrest TF2 Manager v0.6.2
+
+GameBanana store population repair:
+- Uses GameBanana's current apiv11 index and item endpoints for browsing.
+- Treats current TF2 maps as Mod records under the TF2 Maps category (5371).
+- Preserves the older Core API as a fallback only.
+- Keeps submissions visible even when a directly installable file cannot be resolved.
+- Applies GameBanana sort, page, name, game, and category filters at the provider.

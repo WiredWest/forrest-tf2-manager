@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>ForrestTF2Manager.Desktop</RootNamespace>
+    <AssemblyName>Forrest TF2 Manager</AssemblyName>
+    <ApplicationIcon>Assets\ForrestServerManager.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ForrestTF2Manager.Shared\ForrestTF2Manager.Shared.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ForrestServerManager.ico" />
+    <Resource Include="Assets\ForrestServerManager.png" />
+  </ItemGroup>
+</Project>

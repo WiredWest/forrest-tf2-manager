@@ -1,0 +1,20 @@
+FORREST TF2 MANAGER - GITHUB PUBLISHING
+=======================================
+
+The publisher defaults to a PUBLIC GitHub repository.
+
+1. Extract the GitHub repository package to a normal local folder.
+2. Double-click PUBLISH-TO-GITHUB.bat.
+3. If GitHub CLI is not installed, the script will install it with winget.
+4. If you are not signed into GitHub CLI, a secure browser sign-in will open.
+5. The publisher will:
+   - initialize Git if necessary;
+   - commit the current repository contents;
+   - create the public repository "forrest-tf2-manager" if no origin exists;
+   - push the main branch;
+   - set the repository description and topics;
+   - create release v0.7.0;
+   - upload the v0.7.0 intelligent-package-installer ZIP and SHA-256 file; and
+   - open the finished GitHub repository in your browser.
+
+If an origin remote already exists, the script will push to that existing repository instead of creating a second one.

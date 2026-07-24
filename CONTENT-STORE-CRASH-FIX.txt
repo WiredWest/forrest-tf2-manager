@@ -1,0 +1,4 @@
+Forrest TF2 Manager v0.6.0 Revision 1
+
+Fixes the Content Store page crash caused by WPF Run.Text bindings attempting TwoWay access to read-only StoreRow properties.
+All Content Store result-template bindings are explicitly OneWay.

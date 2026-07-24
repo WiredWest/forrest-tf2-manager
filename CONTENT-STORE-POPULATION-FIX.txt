@@ -1,0 +1,8 @@
+Forrest TF2 Manager v0.6.1
+
+Content Store population repair:
+- Dynamic GameBanana allowed-field discovery by item type.
+- Safe fallback field requests for Map, Mod, Tool, Script, and Sound submissions.
+- Visible source-only entries when direct package metadata is absent.
+- Visible unsupported archive entries instead of silently dropping them.
+- Primary green Install Selected action added before Refresh.

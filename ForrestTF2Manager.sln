@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForrestTF2Manager.Shared", "src\ForrestTF2Manager.Shared\ForrestTF2Manager.Shared.csproj", "{4AF2B7F8-8AE0-4BF9-90B0-10A899535F1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForrestTF2Manager.Service", "src\ForrestTF2Manager.Service\ForrestTF2Manager.Service.csproj", "{1538E6DA-9B5C-4684-BD5B-2B3AF6A32B3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForrestTF2Manager.Desktop", "src\ForrestTF2Manager.Desktop\ForrestTF2Manager.Desktop.csproj", "{AF4D71E8-2919-4B5C-9208-971C17A31BA5}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {4AF2B7F8-8AE0-4BF9-90B0-10A899535F1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {4AF2B7F8-8AE0-4BF9-90B0-10A899535F1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {4AF2B7F8-8AE0-4BF9-90B0-10A899535F1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {4AF2B7F8-8AE0-4BF9-90B0-10A899535F1C}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1538E6DA-9B5C-4684-BD5B-2B3AF6A32B3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1538E6DA-9B5C-4684-BD5B-2B3AF6A32B3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1538E6DA-9B5C-4684-BD5B-2B3AF6A32B3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1538E6DA-9B5C-4684-BD5B-2B3AF6A32B3B}.Release|Any CPU.Build.0 = Release|Any CPU
+        {AF4D71E8-2919-4B5C-9208-971C17A31BA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {AF4D71E8-2919-4B5C-9208-971C17A31BA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {AF4D71E8-2919-4B5C-9208-971C17A31BA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {AF4D71E8-2919-4B5C-9208-971C17A31BA5}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

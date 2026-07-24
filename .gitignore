@@ -1,0 +1,37 @@
+# .NET build output
+**/bin/
+**/obj/
+artifacts/
+publish/
+
+# IDE/user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local release output (tracked release assets are explicitly re-included below)
+release/*
+!release/Forrest-TF2-Manager-v0.7.0-Intelligent-Package-Installer.zip
+!release/Forrest-TF2-Manager-v0.7.0-Intelligent-Package-Installer.sha256.txt
+
+# Local/server state
+*.log
+*.bak
+*.tmp
+*.dmp
+ProgramData/
+settings.local.json
+
+# Credentials / environment files
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+secrets.json
+appsettings.Local.json
+appsettings.Development.local.json

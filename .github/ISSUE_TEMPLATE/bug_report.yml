@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible Forrest TF2 Manager problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Forrest version
+      placeholder: 0.7.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2 / Windows Server 2025
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the expected and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log/report output
+      description: Redact passwords, tokens, private URLs, and other credentials.
+      render: text
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Public log safety
+      options:
+        - label: I removed passwords, tokens, private URLs, and other credentials from the material above.
+          required: true

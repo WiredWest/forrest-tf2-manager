@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "name": "Example TF2 Server Package",
+  "type": "SourceMod Plugin and Maps",
+  "version": "1.2.0",
+  "files": [
+    {
+      "source": "package/maps",
+      "destination": "maps"
+    },
+    {
+      "source": "package/configs/example.cfg",
+      "destination": "cfg/sourcemod/example.cfg"
+    },
+    {
+      "source": "package/translations",
+      "destination": "addons/sourcemod/translations"
+    }
+  ],
+  "build": [
+    {
+      "tool": "sourcepawn",
+      "source": "package/scripting/example.sp",
+      "output": "example.smx",
+      "includeDirectories": [
+        "package/scripting/include"
+      ]
+    }
+  ],
+  "configEdits": [
+    {
+      "path": "cfg/server.cfg",
+      "mode": "set-convar",
+      "key": "sm_example_enabled",
+      "value": "1"
+    },
+    {
+      "path": "cfg/sourcemod/example.cfg",
+      "mode": "append-if-missing",
+      "content": "sm_example_mode \"standard\""
+    }
+  ],
+  "postInstallInstructions": [
+    "Restart the TF2 server if Forrest did not restart it automatically.",
+    "Run 'sm plugins list' from the server console and confirm example.smx is loaded.",
+    "Review cfg/sourcemod/example.cfg before enabling the package in production."
+  ]
+}
